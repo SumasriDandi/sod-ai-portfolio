@@ -1,0 +1,33 @@
+{
+    "model": "YOLO11n-OBB",
+    "selected_model": "Fine-tuned",
+    "dataset": "DOTA-v1.0-custom-subset",
+    "split": "test",
+    "test_images": 447,
+    "positive_images": 84,
+    "negative_images": 363,
+    "total_instances": 479,
+    "precision": 0.8250841656817117,
+    "recall": 0.8268928105832416,
+    "mAP50": 0.8680599473943543,
+    "mAP50-95": 0.5528811016718906,
+    "evaluation_duration_seconds": 7.24,
+    "speed_ms_per_image": {
+        "preprocess": 2.313590756150018,
+        "inference": 4.560208228188598,
+        "loss": 0.0012908612967229066,
+        "postprocess": 3.665394995527343
+    },
+    "evaluation_config": {
+        "imgsz": 640,
+        "confidence": 0.001,
+        "nms_iou": 0.7,
+        "max_det": 300
+    },
+    "limitations": [
+        "Potential DOTA pretraining overlap",
+        "Custom source-image split",
+        "Evaluation on filtered image tiles",
+        "Not an official DOTA benchmark"
+    ]
+}

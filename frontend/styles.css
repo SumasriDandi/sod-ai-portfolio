@@ -1,0 +1,236 @@
+/* =========================================
+   SOD AI - GLOBAL DESIGN SYSTEM
+   ========================================= */
+
+:root {
+    --background: #0E1621;
+    --surface: #182534;
+    --accent: #2CBFA0;
+    --text: #E8EEF5;
+    --muted: #8FA9BA;
+    --border: #304050;
+}
+
+/* Main application */
+
+.stApp {
+    background-color: var(--background);
+    color: var(--text);
+}
+
+.block-container {
+    max-width: 1500px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background-color: #101B28;
+    border-right: 1px solid var(--border);
+}
+
+.sidebar-brand {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: var(--accent);
+}
+
+.sidebar-subtitle {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: var(--muted);
+    margin-bottom: 24px;
+}
+
+/* Navigation */
+
+[data-testid="stSidebar"] .stRadio label {
+    padding: 8px;
+    border-radius: 6px;
+}
+
+[data-testid="stSidebar"] .stRadio label:hover {
+    background-color: #203E42;
+}
+
+/* Hero section */
+
+.hero-container {
+    background:
+        radial-gradient(
+            ellipse at top right,
+            rgba(44, 191, 160, 0.14),
+            transparent 55%
+        ),
+        linear-gradient(
+            135deg,
+            #101B28,
+            #0E1621
+        );
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 65px 40px;
+    margin-bottom: 28px;
+}
+
+.hero-eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 800;
+    line-height: 1.15;
+    color: var(--text);
+    margin-bottom: 20px;
+}
+
+.hero-accent {
+    color: var(--accent);
+}
+
+.hero-description {
+    max-width: 760px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+/* Page headings */
+
+.page-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 5px;
+}
+
+.page-subtitle {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+/* Metric cards */
+
+[data-testid="stMetric"] {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--muted);
+}
+
+/* Feature cards */
+
+.feature-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    min-height: 190px;
+    margin-bottom: 12px;
+    transition: border-color 0.2s ease;
+}
+
+.feature-card:hover {
+    border-color: var(--accent);
+}
+
+.feature-number {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.feature-title {
+    color: var(--text);
+    font-size: 20px;
+    font-weight: 600;
+    margin: 12px 0;
+}
+
+.feature-description {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Buttons */
+
+.stButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+    min-height: 44px;
+}
+
+.stButton > button:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+/* Status indicator */
+
+.system-status {
+    color: var(--accent);
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin: 12px 0;
+}
+
+/* Footer */
+
+.app-footer {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    margin-top: 40px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+/* ==========================================
+   GLOBAL HEADER SPACING FIX
+   ========================================== */
+
+[data-testid="stMainBlockContainer"],
+[data-testid="stAppViewContainer"] .main .block-container {
+    padding-top: 5rem !important;
+    padding-bottom: 3rem !important;
+}
+
+/* Page heading */
+
+.page-title {
+    margin-top: 0 !important;
+    margin-bottom: 0.75rem !important;
+    line-height: 1.3 !important;
+    padding-top: 0.25rem !important;
+    overflow: visible !important;
+}
+
+/* Page subtitle */
+
+.page-subtitle {
+    margin-top: 0.25rem !important;
+    margin-bottom: 2rem !important;
+    line-height: 1.5 !important;
+}

@@ -1,0 +1,17 @@
+@"
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.streamlit/secrets.toml
+checkpoints/
+data/
+*.pt
+*.pth
+*.onnx
+*.tif
+*.tiff
+*.zip
+.vscode/
+"@ | Set-Content -Encoding ascii .gitignore

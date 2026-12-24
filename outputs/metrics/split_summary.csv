@@ -1,0 +1,4 @@
+split,source_images,positive_images,negative_images,target_objects,small-vehicle,small-vehicle_images,large-vehicle,large-vehicle_images,tennis-court,tennis-court_images,swimming-pool,swimming-pool_images
+train,328,248,80,9162,5505,182,2204,83,799,111,654,59
+val,70,50,20,1825,1009,37,423,15,189,21,204,10
+test,71,50,21,1990,1149,41,536,18,145,21,160,12

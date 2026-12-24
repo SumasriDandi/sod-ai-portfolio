@@ -1,0 +1,63 @@
+{
+    "dataset": "DOTA v1.0 subset",
+    "total_images": 469,
+    "total_annotations": 1411,
+    "matched_pairs": 469,
+    "inspected_images": 469,
+    "missing_annotations": [],
+    "unused_annotation_count": 942,
+    "unreadable_images": [],
+    "total_objects": 33068,
+    "valid_objects": 33042,
+    "invalid_objects": 26,
+    "empty_images": 0,
+    "image_dimensions": {
+        "min_width": 432,
+        "max_width": 7168,
+        "min_height": 387,
+        "max_height": 6533,
+        "mean_width": 1544.96,
+        "mean_height": 1434.37
+    },
+    "class_distribution": {
+        "plane": 1539,
+        "large-vehicle": 3163,
+        "small-vehicle": 7663,
+        "ship": 15846,
+        "harbor": 2299,
+        "ground-track-field": 19,
+        "soccer-ball-field": 51,
+        "tennis-court": 1133,
+        "baseball-diamond": 72,
+        "swimming-pool": 1018,
+        "roundabout": 50,
+        "basketball-court": 111,
+        "storage-tank": 58,
+        "bridge": 2,
+        "helicopter": 18
+    },
+    "class_image_distribution": {
+        "plane": 46,
+        "large-vehicle": 116,
+        "small-vehicle": 260,
+        "ship": 144,
+        "harbor": 173,
+        "ground-track-field": 16,
+        "soccer-ball-field": 27,
+        "tennis-court": 153,
+        "baseball-diamond": 27,
+        "swimming-pool": 81,
+        "roundabout": 31,
+        "basketball-court": 43,
+        "storage-tank": 8,
+        "bridge": 1,
+        "helicopter": 4
+    },
+    "difficulty_distribution": {
+        "0": 31419,
+        "1": 1623
+    },
+    "invalid_annotation_reasons": {
+        "Coordinates outside image bounds": 26
+    }
+}

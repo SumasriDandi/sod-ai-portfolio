@@ -1,0 +1,16 @@
+class_name,object_count,image_count,percentage
+ship,15846,144,47.9571
+small-vehicle,7663,260,23.1917
+large-vehicle,3163,116,9.5727
+harbor,2299,173,6.9578
+plane,1539,46,4.6577
+tennis-court,1133,153,3.429
+swimming-pool,1018,81,3.0809
+basketball-court,111,43,0.3359
+baseball-diamond,72,27,0.2179
+storage-tank,58,8,0.1755
+soccer-ball-field,51,27,0.1543
+roundabout,50,31,0.1513
+ground-track-field,19,16,0.0575
+helicopter,18,4,0.0545
+bridge,2,1,0.0061
